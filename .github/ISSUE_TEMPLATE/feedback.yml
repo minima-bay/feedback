@@ -1,0 +1,76 @@
+name: Feedback
+description: Tell us what you saw in Minima Bay, good or bad.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing Minima Bay. Everything you write here is public.
+        Never write your 24 words, a private key or a password, and keep them out of screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Minima Bay version
+      description: Shown on the home screen and in Menu, About.
+      placeholder: "0.0.14.019"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: "Pixel 7, Android 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where it happened
+      options:
+        - Minima Bay itself (set up, wallet, settings)
+        - The Faucet
+        - The Bridge
+        - The Pool
+        - The Rapids
+        - The Springboard
+        - Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps that led to it
+      placeholder: |
+        1. Opened The Faucet
+        2. Pressed Pour
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: false
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag an image here if you have one. Check that it shows no 24 words, keys or passwords.
+    validations:
+      required: false
+  - type: input
+    id: when
+    attributes:
+      label: When it happened
+      placeholder: "12 Dec, about 10:30"
+    validations:
+      required: false
